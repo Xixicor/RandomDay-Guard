@@ -8,7 +8,7 @@
           "localized": "docs/locales/ar/اقرأني.md",
           "localized_sha256": "7e779d360fc3ab43ddfbaaff8552ab21ac8f3d06a417b2ff44bc58b54eb141da",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/ar/سجل_التغيير.md",
@@ -212,7 +212,7 @@
           "localized": "docs/locales/binary/01010010_01000101_01000001_01000100_01001101_01000101.md",
           "localized_sha256": "1218313cb518b9fead8642a52bb732bc17d7abf536c6341afd19ff4676cf5de9",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/binary/00000001.md",
@@ -416,7 +416,7 @@
           "localized": "docs/locales/bn/আমাকে-পড়ুন.md",
           "localized_sha256": "525242389b64cf17bba86efbc88d6856643f5431e914409bb0cc1e6aec120283",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/bn/লগ_পরিবর্তন_করুন.md",
@@ -620,7 +620,7 @@
           "localized": "docs/locales/bo/ཀློག་རོགས།.md",
           "localized_sha256": "022bb27150d34142974df4b63669e3a301a7a07866ecfefbef84847173cf93e0",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/bo/བསྒྱུར་བཅོས་དྲན་ཐོ་.md",
@@ -824,7 +824,7 @@
           "localized": "docs/locales/de/LIES_MICH.md",
           "localized_sha256": "e0d2cf28daf25c8a19b33320e6cf021479c52897d6218791341d862d3bff2415",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/de/ÄNDERUNGSPROTOKOLL.md",
@@ -1028,7 +1028,7 @@
           "localized": "docs/locales/el/ΔΙΑΒΑΣΕ_ΜΕ.md",
           "localized_sha256": "d89f2078f57133aa748cdf2ac253a973465ec192901644d10f25acb5e0bbe39f",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/el/ΑΡΧΕΊΟ_ΚΑΤΑΓΡΑΦΉΣ_ΑΛΛΑΓΏΝ.md",
@@ -1232,7 +1232,7 @@
           "localized": "docs/locales/es-MX/LÉEME.md",
           "localized_sha256": "ddb297eb38ed3d2fc9c1b27c9004098692c3423a46cc982debb1123a688e2c09",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/es-MX/REGISTRO_DE_CAMBIOS.md",
@@ -1436,7 +1436,7 @@
           "localized": "docs/locales/fa/مرا_بخوان.md",
           "localized_sha256": "a53887b25731fee77395dc5646c487c9818f14fe638b99ffe52f756adeea8dc8",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/fa/تغییر_گزارش.md",
@@ -1640,7 +1640,7 @@
           "localized": "docs/locales/fr/LISEZ_MOI.md",
           "localized_sha256": "7527e173a288934031cd11e761c62849b87aee49ebec4f34fecd06f54a30af23",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/fr/JOURNAL_DES_MODIFICATIONS.md",
@@ -1844,7 +1844,7 @@
           "localized": "docs/locales/hi/मुझे-पढ़ें.md",
           "localized_sha256": "dae7cdca0841a1ee5409606ddbdbe2fbc935f3f5b5267eeeee040fdd3c6e8397",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/hi/लॉग_बदलें.md",
@@ -2048,7 +2048,7 @@
           "localized": "docs/locales/hu/OLVASS_EL.md",
           "localized_sha256": "72cac8008c4600c6976abb80d08a58ba7ca1714fd5f3a51579cec859cb2a8313",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/hu/VÁLTOZÁSNAPLÓ.md",
@@ -2252,7 +2252,7 @@
           "localized": "docs/locales/hy/ԿԱՐԴԱ_ԻՆՁ.md",
           "localized_sha256": "b98b47a3a558509712875434da882d22468567adcdb93f0fd95bc6abbbbbd337",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/hy/ՓՈՓՈԽՈՒԹՅԱՆ_ՄԱՏՅԱՆ.md",
@@ -2456,7 +2456,7 @@
           "localized": "docs/locales/id/BACA_SAYA.md",
           "localized_sha256": "45a6e8856f717f00eb07a56605a909e4e68039702d1e4ba0799a2936ea59c2a1",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/id/PERUBAHAN_LOG.md",
@@ -2660,7 +2660,7 @@
           "localized": "docs/locales/ja/お読みください.md",
           "localized_sha256": "5d2058958b39fed4fa8032a4cb0af4ce48199d756116662363baaad3ce8ddbf4",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/ja/変更ログ.md",
@@ -2864,7 +2864,7 @@
           "localized": "docs/locales/ka/წამიკითხე.md",
           "localized_sha256": "22c881b482578dfb39bf4b08e040fb4b1ee2d580cb93a532491e9413eafc1c21",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/ka/ᲟᲣᲠᲜᲐᲚᲘᲡ_ᲨᲔᲪᲕᲚᲐ.md",
@@ -3068,7 +3068,7 @@
           "localized": "docs/locales/ko/읽어주세요.md",
           "localized_sha256": "6603814ffd0723e36f4b1846cc248df519dec3a054ed4864f15792094565326c",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/ko/변경_로그.md",
@@ -3272,7 +3272,7 @@
           "localized": "docs/locales/la/LEGE_ME.md",
           "localized_sha256": "950acb05402e162ec5552cc0666291fe23c5d4ebdf5d084aa0e44f671f8192b8",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/la/LOGAMENTUM_MUTA.md",
@@ -3476,7 +3476,7 @@
           "localized": "docs/locales/mn/НАМАЙГ_УНШ.md",
           "localized_sha256": "b9c9f24ac5cc532a99cea713b5c5cecd087935251338bff302544fabbd9dabcf",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/mn/ӨӨРЧЛӨЛТИЙН_БҮРТГЭЛ.md",
@@ -3680,7 +3680,7 @@
           "localized": "docs/locales/pt-BR/LEIA-ME.md",
           "localized_sha256": "fa0cbd49acbcf81c08cc663917398ffb4237115c782e1f2943e81d3968945a7e",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/pt-BR/REGISTRO_DE_ALTERAÇÕES.md",
@@ -3884,7 +3884,7 @@
           "localized": "docs/locales/ru/ПРОЧТИ_МЕНЯ.md",
           "localized_sha256": "594a052ead7f48b1c2307e6e62b788a0a83fb5689d0657e3aa754c79f47a8234",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/ru/ЖУРНАЛ_ИЗМЕНЕНИЙ.md",
@@ -4088,7 +4088,7 @@
           "localized": "docs/locales/sw/NISOME.md",
           "localized_sha256": "1b355b459713a2143b0c415124e92f3d15107f08fcad5557a66930efbfb4dc25",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/sw/BADILISHA_KUMBUKUMBU.md",
@@ -4292,7 +4292,7 @@
           "localized": "docs/locales/ta/என்னைப்_படியுங்கள்.md",
           "localized_sha256": "cb1c3065f9b392f2dcc3c30ab4282887b3f1b2b826012beea737422d9b4f633c",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/ta/பதிவை_மாற்று.md",
@@ -4496,7 +4496,7 @@
           "localized": "docs/locales/th/โปรดอ่าน.md",
           "localized_sha256": "ef23066c3c3a499bf02cca5481301b1d20b0452ebb92cf1f09defc9d3796c680",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/th/บันทึกการเปลี่ยนแปลง.md",
@@ -4700,7 +4700,7 @@
           "localized": "docs/locales/tr/BENİ_OKU.md",
           "localized_sha256": "fd4e2d1aacc51372322ca82da1a61399fd06ee93f82b95d9fe03d57c9316eece",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/tr/DEĞIŞIKLIK_GÜNLÜĞÜ.md",
@@ -4904,7 +4904,7 @@
           "localized": "docs/locales/ur/مجھے_پڑھیں.md",
           "localized_sha256": "9ad424bd1f5b00a8f754feed22b9cbe660d48153dff8e9f1e03fe8ea9c02e313",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/ur/لاگ_تبدیل_کریں.md",
@@ -5108,7 +5108,7 @@
           "localized": "docs/locales/vi/ĐỌC_TÔI.md",
           "localized_sha256": "b8bc16d55eef83493d28c9c05449ec7a9eddf2598af897c02ae2c006f41ffd01",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/vi/NHẬT_KÝ_THAY_ĐỔI.md",
@@ -5312,7 +5312,7 @@
           "localized": "docs/locales/zh-CN/请读我.md",
           "localized_sha256": "004085d0265fbb89ce1edcbe9de7d52e7481fc609b3346a7f9b585b4ad1afab4",
           "source": "README.md",
-          "source_sha256": "cff720ed8574eef974103962cf3ebfd3c6aa85b5e3578f7380dd9ffc866586e3"
+          "source_sha256": "88f02b18da84b8b21a6b9c88fca7888aa201cd86a87f18d30f099b428c8805cf"
         },
         {
           "localized": "docs/locales/zh-CN/更改日志.md",

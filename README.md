@@ -109,6 +109,12 @@ records why.
 
 Licence: open source (OLM-ABIERTO) under the Olmteka Terms (olmteka.com/legal). Code: CC BY-NC-SA 4.0, no selling, with credit to Olmteka Studio. Art, sounds and everything else © Olmteka, all rights reserved; no selling, no use of the originals. See LICENSE and LICENSE-ART.md.
 
+### AI use / Uso de IA
+
+Design, rules and testing: Olmteka Studio. Generative AI tools assisted with parts of the code, documentation and translations, and with the page GIFs (Nexus: "AI Assisted", "AI Media").
+
+Diseño, reglas y pruebas: Olmteka Studio. Se usaron herramientas de IA generativa como apoyo en partes del código, la documentación y las traducciones, y en los GIF de la página (Nexus: "AI Assisted", "AI Media").
+
 ## Help and project links
 
 **Install and operate RandomDayGuard**
