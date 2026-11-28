@@ -80,3 +80,5 @@ Todos os documentos públicos do Markdown estão disponíveis neste idioma com n
 ## Licença
 
 Licença: código aberto (OLM-ABIERTO) conforme os Termos da Olmteka (olmteka.com/legal). Código: CC BY-NC-SA 4.0, proibida a venda, com crédito à Olmteka Studio. Arte, sons e todo o resto © Olmteka, todos os direitos reservados; não se vende nem se usam os originais. Veja LICENSE e LICENSE-ART.md.
+
+Uso de IA: design, regras e testes da Olmteka Studio. Ferramentas de IA generativa ajudaram em partes do código, da documentação e das traduções, e nos GIFs da página (Nexus: "AI Assisted", "AI Media").

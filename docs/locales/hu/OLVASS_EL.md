@@ -79,3 +79,5 @@ Minden nyilvános Markdown-dokumentum elérhető ezen a nyelven, lokalizált fá
 ## Licenc
 
 Licenc: nyílt forráskód (OLM-ABIERTO) az Olmteka Feltételei szerint (olmteka.com/legal). Kód: CC BY-NC-SA 4.0, eladni tilos, az Olmteka Studio feltüntetésével. Grafika, hangok és minden más © Olmteka, minden jog fenntartva; nem eladható, az eredetik nem használhatók. Lásd: LICENSE és LICENSE-ART.md.
+
+MI-használat: a tervezés, a szabályok és a tesztelés az Olmteka Studio munkája. Generatív MI-eszközök segítettek a kód, a dokumentáció és a fordítások egyes részeiben, valamint az oldal GIF-jeiben (Nexus: „AI Assisted”, „AI Media”).

@@ -78,3 +78,5 @@ Setiap dokumen Penurunan Harga publik tersedia dalam bahasa ini dengan nama file
 ## Lisensi
 
 Lisensi: sumber terbuka (OLM-ABIERTO) menurut Ketentuan Olmteka (olmteka.com/legal). Kode: CC BY-NC-SA 4.0, dilarang dijual, dengan kredit untuk Olmteka Studio. Grafis, suara, dan semua hal lainnya © Olmteka, seluruh hak cipta dilindungi; tidak dijual dan file aslinya tidak digunakan. Lihat LICENSE dan LICENSE-ART.md.
+
+Penggunaan AI: desain, aturan, dan pengujian oleh Olmteka Studio. Alat AI generatif membantu sebagian kode, dokumentasi, dan terjemahan, serta GIF halaman (Nexus: "AI Assisted", "AI Media").

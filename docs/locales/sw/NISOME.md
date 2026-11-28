@@ -79,3 +79,5 @@ Kila hati ya Markdown ya umma inapatikana katika lugha hii yenye majina ya faili
 ## Leseni
 
 Leseni: programu huria (OLM-ABIERTO) chini ya Masharti ya Olmteka (olmteka.com/legal). Msimbo: CC BY-NC-SA 4.0, ni marufuku kuuza, kwa kutaja Olmteka Studio. Michoro, sauti na kila kitu kingine © Olmteka, haki zote zimehifadhiwa; hakuna kuuza wala kutumia faili asili. Tazama LICENSE na LICENSE-ART.md.
+
+Matumizi ya AI: muundo, sheria na majaribio na Olmteka Studio. Zana za AI zalishi zilisaidia sehemu za msimbo, nyaraka na tafsiri, pamoja na GIF za ukurasa (Nexus: "AI Assisted", "AI Media").

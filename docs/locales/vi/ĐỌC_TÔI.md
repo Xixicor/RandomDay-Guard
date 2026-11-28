@@ -79,3 +79,5 @@ Mọi tài liệu Markdown công khai đều có sẵn bằng ngôn ngữ này v
 ## Giấy phép
 
 Giấy phép: mã nguồn mở (OLM-ABIERTO) theo Điều khoản của Olmteka (olmteka.com/legal). Mã: CC BY-NC-SA 4.0, cấm bán, ghi công Olmteka Studio. Hình ảnh, âm thanh và mọi thứ khác © Olmteka, bảo lưu mọi quyền; không bán, không dùng bản gốc. Xem LICENSE và LICENSE-ART.md.
+
+Sử dụng AI: thiết kế, quy tắc và kiểm thử do Olmteka Studio thực hiện. Các công cụ AI tạo sinh đã hỗ trợ một phần mã, tài liệu và bản dịch, cùng các GIF của trang (Nexus: "AI Assisted", "AI Media").

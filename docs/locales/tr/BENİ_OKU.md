@@ -80,3 +80,5 @@ Her genel Markdown belgesi yerelleştirilmiş dosya adlarıyla bu dilde mevcuttu
 ## Lisans
 
 Lisans: Olmteka Koşulları'na göre açık kaynak (OLM-ABIERTO) (olmteka.com/legal). Kod: CC BY-NC-SA 4.0, satışı yasaktır, Olmteka Studio'ya atıf yapılarak. Grafikler, sesler ve diğer her şey © Olmteka, tüm hakları saklıdır; satılamaz, orijinaller kullanılamaz. Bkz. LICENSE ve LICENSE-ART.md.
+
+Yapay zekâ kullanımı: tasarım, kurallar ve testler Olmteka Studio’ya aittir. Üretken yapay zekâ araçları kodun, belgelerin ve çevirilerin bazı bölümlerinde ve sayfa GIF’lerinde yardımcı oldu (Nexus: "AI Assisted", "AI Media").

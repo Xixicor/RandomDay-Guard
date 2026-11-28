@@ -78,3 +78,5 @@ Omne documentum publicum Markdown praesto est hac lingua cum nominibus fasciculi
 ## Licentia
 
 Licentia: codex apertus (OLM-ABIERTO) secundum Condiciones Olmteka (olmteka.com/legal). Codex: CC BY-NC-SA 4.0, venditio vetita, cum mentione Olmteka Studio. Ars, soni et cetera omnia © Olmteka, omnia iura reservata; nec venditio nec usus originalium. Vide LICENSE et LICENSE-ART.md.
+
+Usus intellegentiae artificialis: consilium, regulae et probationes ab Olmteka Studio. Instrumenta intellegentiae artificialis generativae partes codicis, documentorum et translationum atque GIF paginae adiuverunt (Nexus: "AI Assisted", "AI Media").
